@@ -1,0 +1,10 @@
+# 构建产物只作为 Release 资产上传，不进仓库历史
+*.exe
+*.pdb
+*.zip
+*.7z
+
+# 打包临时文件
+[Dd]ebug/
+[Rr]elease/
+artifacts/
